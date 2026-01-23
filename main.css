@@ -1,0 +1,15 @@
+.rating-section-active {
+
+}
+
+.rating-section-inactive {
+    display: none;
+}
+
+.thank-you-section-inactive {
+    display: none;
+}
+
+.thank-you-section--active {
+    display: block;
+}
