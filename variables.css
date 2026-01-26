@@ -1,0 +1,49 @@
+:root {
+    /*COLORS*/
+    --white: hsl(0, 100%, 100%);
+    --black: hsl(0, 0%, 0%);
+    --grey-950: hsl(216, 12%, 8%);
+    --grey-900: hsl(213, 19%, 18%);
+    --grey-500: hsl(217, 12%, 63%);
+    --orange-500: hsl(25, 97%, 53%);
+
+    /*TYPOGRAPHY*/
+    /*Size*/
+    --font-size-xl: 28px;
+    --font-size-large: 24px;
+    --font-size-regular: 16px;
+    --font-size-small: 15px;
+    --font-size-xs: 14px;
+
+    /*Line height*/
+    --line-height-xl: 35px;
+    --line-height-large: 30px;
+    --line-height-regular: 24px;
+    --line-height-small: 22px;
+    --line-height-xs: 19px;
+    --line-height-xxs: 18px;
+
+    /*Font weight*/
+    --font-bold: 700;
+    --font-regular: 400;
+
+    /*Letter spacing*/
+    --letter-spacing-xl: 2px;
+    --letter-spacing-large: 1.87px;
+    --letter-spacing-regular: 0.2px;
+    --letter-spacing-small: 0.17px;
+    --letter-spacing-xs: 0px;
+
+    /*Font family*/
+    --font-family: "Overpass", sans-serif;
+
+    /*SPACING*/
+    --spacing-0: 0px;
+    --spacing-100: 8px;
+    --spacing-200: 16px;
+    --spacing-300: 24px;
+    --spacing-400: 32px;
+    --spacing-500: 40px;
+    --spacing-1300: 104px;
+    --spacing-1700: 136px;
+}
